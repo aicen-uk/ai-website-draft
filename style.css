@@ -311,3 +311,4 @@
   .steps { grid-template-columns: 1fr; }
   .steps li::after { display: none; }
 }
+.callout { background: #FFF8E6; border-left: 5px solid #E0B93A; border-radius: 10px; padding: .85rem 1.1rem; margin: 0 0 1.5rem; }
