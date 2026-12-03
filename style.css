@@ -183,8 +183,9 @@
 .hub-card span { color: var(--muted); font-size: .95rem; }
 @media (max-width: 900px) { .page-grid { grid-template-columns: 1fr; } }
 
-.brand img { display: block; height: 64px; width: auto; }
-@media (max-width: 560px) { .brand img { height: 52px; } }
+.brand img { display: block; height: 88px; width: auto; }
+@media (max-width: 1180px) { .brand img { height: 72px; } }
+@media (max-width: 560px) { .brand img { height: 60px; } }
 .note-inline { font-size: .85em; color: var(--muted); }
 .team-card { display: flex; align-items: center; gap: 1rem; }
 .avatar { flex: none; width: 64px; height: 64px; border-radius: 50%; background: #B1E1C9; color: var(--navy); display: grid; place-items: center; font-family: Georgia, serif; font-weight: 700; font-size: 1.3rem; }
@@ -268,4 +269,16 @@
   .bulletin-list li { grid-template-columns: 52px minmax(0, 1fr); }
   .bulletin-list li a { grid-column: 2; }
   .coming-up { grid-template-columns: 1fr; }
+}
+
+/* Switch to the compact Menu button before the full menu runs out of room */
+@media (max-width: 1120px) {
+  .header-inner { flex-wrap: wrap; }
+  nav.main.desktop { display: none; }
+  .menu-toggle { display: block; }
+  .menu-toggle nav.main { flex-basis: 100%; }
+  .menu-toggle[open] { width: 100%; }
+  .menu-toggle nav.main > ul { flex-direction: column; margin-top: .75rem; }
+  .menu-toggle nav.main .sub { display: block; position: static; box-shadow: none; border: 0; padding: 0 0 0 1rem; min-width: 0; }
+  .menu-toggle nav.main .has-sub > a::after { display: none; }
 }
