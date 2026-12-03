@@ -272,7 +272,7 @@
 }
 
 /* Switch to the compact Menu button before the full menu runs out of room */
-@media (max-width: 1120px) {
+@media (max-width: 1180px) {
   .header-inner { flex-wrap: wrap; }
   nav.main.desktop { display: none; }
   .menu-toggle { display: block; }
