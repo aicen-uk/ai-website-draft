@@ -226,3 +226,13 @@
 .key-y { background: #FFE58A; }
 .key-b { background: #EAF2FB; color: #2A5A8F; border-left: 4px solid #3B6EA8; }
 .key-d { background: #FAFBFC; color: var(--muted); border: 1px dashed #8FA2B0; }
+
+/* ---------- Study days ---------- */
+.event-card { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 1.5rem; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; background: var(--white); box-shadow: 0 4px 20px rgba(23,50,74,.06); }
+.event-date { background: var(--navy); color: #fff; border-radius: 12px; text-align: center; padding: 1rem .5rem; display: flex; flex-direction: column; gap: .3rem; align-self: start; }
+.event-date .verify { font-size: .75rem; }
+.event-info h3 { font-size: 1.3rem; }
+.event-facts { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: .4rem 1rem; margin: 0 0 1.25rem; }
+.event-facts dt { font-weight: 700; color: var(--navy); }
+.event-facts dd { margin: 0; }
+@media (max-width: 560px) { .event-card { grid-template-columns: 1fr; } .event-date { flex-direction: row; justify-content: center; } }
