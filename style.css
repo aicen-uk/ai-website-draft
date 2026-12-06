@@ -395,3 +395,17 @@
 .page-care-team .team-group.g3 .role-list details:hover, .page-care-team .team-group.g3 .role-list details[open] { border-color: #6B5A9E; }
 .page-care-team .team-group.g3 .role-list summary:hover { background: #E8E1F5; }
 .page-care-team .role-list details[open] summary::after { background: var(--navy); }
+
+/* Bolder arrows between pathway steps (care team + referral pages) */
+.steps { gap: 2.2rem; }
+.steps li:not(:last-child)::after { content: "\279C"; right: -1.95rem; top: 50%; transform: translateY(-50%); width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--teal); color: #fff; font-size: 1rem; line-height: 1.7rem; text-align: center; box-shadow: 0 2px 5px rgba(20,61,71,.25); z-index: 1; }
+@media (max-width: 900px) {
+  .steps { gap: 2.2rem 2.2rem; }
+  .steps li:nth-child(2)::after { display: none; }
+}
+@media (max-width: 560px) {
+  .steps li:not(:last-child)::after { display: block; right: auto; left: 50%; top: auto; bottom: -1.95rem; transform: translateX(-50%) rotate(90deg); }
+}
+.steps { gap: 2.6rem; }
+.steps li:not(:last-child)::after { width: 2.2rem; height: 2.2rem; line-height: 2.2rem; font-size: 1.35rem; font-weight: 900; right: -2.3rem; }
+@media (max-width: 560px) { .steps li:not(:last-child)::after { right: auto; bottom: -2.4rem; } }
