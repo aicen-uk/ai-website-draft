@@ -437,3 +437,9 @@
 .pic-body > span:not(.pic-go) { font-size: .95rem; color: #3d5a62; }
 .pic-go { margin-top: auto; padding-top: .4rem; font-weight: 700; color: var(--teal-dark); }
 .pic-card.c2 .pic-go { color: #8E4322; } .pic-card.c3 .pic-go { color: #2F5C8C; } .pic-card.c4 .pic-go { color: #54467F; }
+
+/* Homepage intro: balance the two boxes */
+.intro-grid { align-items: stretch; }
+.intro-art { display: flex; justify-content: center; gap: 1rem; background: var(--mint); border-radius: 12px; padding: .4rem 1rem; margin-bottom: 1.1rem; }
+.intro-art img { width: 50%; max-width: 230px; height: auto; max-height: 160px; object-fit: contain; }
+@media (max-width: 640px) { .intro-art img:nth-child(2) { display: none; } .intro-art img { width: 70%; } }
