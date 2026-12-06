@@ -375,3 +375,20 @@
 .page-care-team .content > section > p:last-child, .page-care-team .content > section > ul:last-child { margin-bottom: 0; }
 .page-care-team .team-group { background: var(--sand); }
 .page-care-team .review-box { margin-top: 0; }
+
+/* Care team page: stronger, distinct card colours */
+.page-care-team .content > section { border-width: 2px; box-shadow: 0 3px 10px rgba(20,61,71,.10); }
+.page-care-team .content > section > h2 { color: #fff; border-bottom: 0; }
+.page-care-team .content > section:nth-of-type(5n+1) { background: #F1FAF5; border-color: #2D6A80; }
+.page-care-team .content > section:nth-of-type(5n+1) > h2 { background: #2D6A80; }
+.page-care-team .content > section:nth-of-type(5n+2) { background: #FFFFFF; border-color: #143D47; }
+.page-care-team .content > section:nth-of-type(5n+2) > h2 { background: #143D47; }
+.page-care-team .content > section:nth-of-type(5n+3) { background: #FFF6EE; border-color: #C8693E; }
+.page-care-team .content > section:nth-of-type(5n+3) > h2 { background: #B85A30; }
+.page-care-team .content > section:nth-of-type(5n+4) { background: #EEF4FB; border-color: #3E6FA3; }
+.page-care-team .content > section:nth-of-type(5n+4) > h2 { background: #3E6FA3; }
+.page-care-team .content > section:nth-of-type(5n+5) { background: #F5F1FA; border-color: #6B5A9E; }
+.page-care-team .content > section:nth-of-type(5n+5) > h2 { background: #6B5A9E; }
+.page-care-team .content > section:nth-of-type(5n+3) .steps li { background: #FFE6D3; }
+.page-care-team .content > section:nth-of-type(5n+3) .step-n { background: #B85A30; }
+.page-care-team .content > section:nth-of-type(5n+3) .steps li::after { color: #B85A30; }
