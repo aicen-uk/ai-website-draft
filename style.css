@@ -316,3 +316,9 @@
 .past-days li { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 1rem; padding: .55rem 0 .55rem 1rem; }
 .past-days strong { color: var(--navy); }
 @media (max-width: 560px) { .past-days li { grid-template-columns: 1fr; gap: .1rem; } }
+.officer-cards .hub-card { background: var(--mint); border-color: #CFE9DC; }
+.officer-cards .avatar { background: #fff; width: 72px; height: 72px; font-size: 1.4rem; }
+.name-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .6rem 1rem; }
+.name-chip { display: flex; align-items: center; gap: .75rem; padding: .5rem .25rem; border-bottom: 1px solid var(--line); }
+.name-chip strong { color: var(--navy); font-weight: 600; }
+.avatar.sm { width: 40px; height: 40px; font-size: .9rem; }
