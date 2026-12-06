@@ -376,19 +376,22 @@
 .page-care-team .team-group { background: var(--sand); }
 .page-care-team .review-box { margin-top: 0; }
 
-/* Care team page: stronger, distinct card colours */
-.page-care-team .content > section { border-width: 2px; box-shadow: 0 3px 10px rgba(20,61,71,.10); }
-.page-care-team .content > section > h2 { color: #fff; border-bottom: 0; }
-.page-care-team .content > section:nth-of-type(5n+1) { background: #F1FAF5; border-color: #2D6A80; }
-.page-care-team .content > section:nth-of-type(5n+1) > h2 { background: #2D6A80; }
-.page-care-team .content > section:nth-of-type(5n+2) { background: #FFFFFF; border-color: #143D47; }
-.page-care-team .content > section:nth-of-type(5n+2) > h2 { background: #143D47; }
-.page-care-team .content > section:nth-of-type(5n+3) { background: #FFF6EE; border-color: #C8693E; }
-.page-care-team .content > section:nth-of-type(5n+3) > h2 { background: #B85A30; }
-.page-care-team .content > section:nth-of-type(5n+4) { background: #EEF4FB; border-color: #3E6FA3; }
-.page-care-team .content > section:nth-of-type(5n+4) > h2 { background: #3E6FA3; }
-.page-care-team .content > section:nth-of-type(5n+5) { background: #F5F1FA; border-color: #6B5A9E; }
-.page-care-team .content > section:nth-of-type(5n+5) > h2 { background: #6B5A9E; }
-.page-care-team .content > section:nth-of-type(5n+3) .steps li { background: #FFE6D3; }
-.page-care-team .content > section:nth-of-type(5n+3) .step-n { background: #B85A30; }
-.page-care-team .content > section:nth-of-type(5n+3) .steps li::after { color: #B85A30; }
+/* Care team: colour the three team groups distinctly (section cards stay calm) */
+.page-care-team .team-group { border-left-width: 0; border: 2px solid; padding: 0 1.1rem .7rem; overflow: hidden; }
+.page-care-team .team-group h3 { margin: 0 -1.1rem .2rem; padding: .6rem 1.1rem; color: #fff; }
+.page-care-team .team-group .tg-intro { margin-top: .4rem; }
+.page-care-team .team-group.g1 { background: #EAF6F0; border-color: #2D6A80; }
+.page-care-team .team-group.g1 h3 { background: #2D6A80; }
+.page-care-team .team-group.g2 { background: #FFF3EA; border-color: #B85A30; }
+.page-care-team .team-group.g2 h3 { background: #B85A30; }
+.page-care-team .team-group.g2 .role-list summary::after { background: #B85A30; }
+.page-care-team .team-group.g2 .role-list summary strong { color: #8E4322; }
+.page-care-team .team-group.g2 .role-list details:hover, .page-care-team .team-group.g2 .role-list details[open] { border-color: #B85A30; }
+.page-care-team .team-group.g2 .role-list summary:hover { background: #FFE6D3; }
+.page-care-team .team-group.g3 { background: #F3EFFA; border-color: #6B5A9E; }
+.page-care-team .team-group.g3 h3 { background: #6B5A9E; }
+.page-care-team .team-group.g3 .role-list summary::after { background: #6B5A9E; }
+.page-care-team .team-group.g3 .role-list summary strong { color: #54467F; }
+.page-care-team .team-group.g3 .role-list details:hover, .page-care-team .team-group.g3 .role-list details[open] { border-color: #6B5A9E; }
+.page-care-team .team-group.g3 .role-list summary:hover { background: #E8E1F5; }
+.page-care-team .role-list details[open] summary::after { background: var(--navy); }
