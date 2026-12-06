@@ -368,3 +368,10 @@
 .role-list details[open] { border-color: var(--teal); }
 .role-list details[open] summary { border-bottom: 1px dashed #CFE3D8; border-radius: 10px 10px 0 0; }
 .role-list details p { margin: 0; background: transparent; padding: .7rem .9rem .9rem; }
+
+/* Care team page: each section as a card */
+.page-care-team .content > section { background: #fff; border: 1px solid #D6E8DE; border-radius: var(--radius); padding: 0 1.4rem 1.2rem; margin: 0 0 1.5rem; box-shadow: 0 2px 8px rgba(20,61,71,.06); overflow: hidden; }
+.page-care-team .content > section > h2 { margin: 0 -1.4rem 1rem; padding: .8rem 1.4rem; background: var(--mint); border-bottom: 3px solid var(--teal); font-size: 1.3rem; }
+.page-care-team .content > section > p:last-child, .page-care-team .content > section > ul:last-child { margin-bottom: 0; }
+.page-care-team .team-group { background: var(--sand); }
+.page-care-team .review-box { margin-top: 0; }
