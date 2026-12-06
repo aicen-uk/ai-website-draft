@@ -337,3 +337,21 @@
 .role-card .role-sub { font-size: .9rem; color: var(--teal-dark); font-weight: 600; margin: 0 0 .5rem; }
 .role-card p { font-size: .95rem; margin: 0 0 .5rem; }
 .role-card .role-where { font-size: .88rem; background: var(--mint); border-radius: 8px; padding: .3rem .6rem; margin: .4rem 0 0; }
+
+/* Care team grouped list (replaces role cards) */
+.team-groups { display: grid; gap: 1.1rem; }
+.team-group { border-left: 6px solid var(--teal); background: var(--sand); border-radius: var(--radius); padding: 1rem 1.2rem .6rem; }
+.team-group.g2 { border-left-color: var(--navy); }
+.team-group.g3 { border-left-color: #8DBFA6; }
+.team-group h3 { margin: 0 0 .15rem; font-size: 1.15rem; color: var(--navy); }
+.tg-intro { margin: 0 0 .6rem; font-size: .95rem; color: #3d5a62; }
+.role-list { list-style: none; margin: 0; padding: 0; }
+.role-list li { border-top: 1px solid #D6E8DE; }
+.role-list summary { cursor: pointer; list-style: none; display: grid; grid-template-columns: minmax(12rem, 16rem) 1fr auto; gap: .2rem 1rem; align-items: baseline; padding: .65rem 0; }
+.role-list summary::-webkit-details-marker { display: none; }
+.role-list summary::after { content: "+"; color: var(--teal); font-weight: 700; font-size: 1.2rem; }
+.role-list details[open] summary::after { content: "–"; }
+.role-list summary strong { color: var(--teal-dark); }
+.role-list summary span { font-size: .95rem; }
+.role-list details p { margin: 0 0 .8rem; font-size: .95rem; background: #fff; border-radius: 8px; padding: .6rem .8rem; }
+@media (max-width: 640px) { .role-list summary { grid-template-columns: 1fr auto; } .role-list summary span { grid-column: 1; } .role-list summary::after { grid-row: 1; grid-column: 2; } }
