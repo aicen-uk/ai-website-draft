@@ -443,3 +443,22 @@
 .intro-art { display: flex; justify-content: center; gap: 1rem; background: var(--mint); border-radius: 12px; padding: .4rem 1rem; margin-bottom: 1.1rem; }
 .intro-art img { width: 50%; max-width: 230px; height: auto; max-height: 160px; object-fit: contain; }
 @media (max-width: 640px) { .intro-art img:nth-child(2) { display: none; } .intro-art img { width: 70%; } }
+
+/* About AI: types and inheritance cards */
+.type-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0 1.2rem; }
+@media (max-width: 900px) { .type-cards { grid-template-columns: 1fr; } }
+.type-card { border: 2px solid; border-radius: var(--radius); padding: 0 1rem 1rem; overflow: hidden; }
+.type-card h3 { margin: 0 -1rem .3rem; padding: .6rem 1rem; color: #fff; font-size: 1.08rem; }
+.type-card .type-sub { font-weight: 700; margin: .2rem 0 .6rem; }
+.type-card dl { margin: 0; }
+.type-card dt { font-weight: 700; font-size: .85rem; text-transform: uppercase; letter-spacing: .03em; margin-top: .6rem; }
+.type-card dd { margin: .15rem 0 0; font-size: .95rem; }
+.type-card.t1 { background: #EAF6F0; border-color: #2D6A80; } .type-card.t1 h3 { background: #2D6A80; } .type-card.t1 .type-sub, .type-card.t1 dt { color: #1F5164; }
+.type-card.t2 { background: #FFF3EA; border-color: #B85A30; } .type-card.t2 h3 { background: #B85A30; } .type-card.t2 .type-sub, .type-card.t2 dt { color: #8E4322; }
+.type-card.t3 { background: #F3EFFA; border-color: #6B5A9E; } .type-card.t3 h3 { background: #6B5A9E; } .type-card.t3 .type-sub, .type-card.t3 dt { color: #54467F; }
+.inherit-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: .8rem 0 1rem; }
+@media (max-width: 900px) { .inherit-cards { grid-template-columns: 1fr; } }
+.inherit-card { background: #fff; border: 1px solid #D6E8DE; border-top: 5px solid var(--teal); border-radius: var(--radius); padding: 1rem; }
+.inherit-card h3 { font-size: 1.02rem; margin: .4rem 0 .4rem; color: var(--navy); }
+.inherit-card p { font-size: .95rem; margin: 0; }
+.inh-n { display: inline-flex; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--navy); color: #fff; align-items: center; justify-content: center; font-weight: 700; }
